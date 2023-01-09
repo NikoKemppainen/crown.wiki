@@ -19,4 +19,16 @@ def huuhaa(etunimi, sukunimi):
     print('Hyvää huomenta', etunimi)
     print('Mitäs tänään tehtäisiin?')
 ```
+| Asetus | Arvo |
+|---|---|
+ Ram| 64 
+ CPU| Intel i7
+ HDU| 8 TB
+ NIC| 10 GBps
+
+> :warning: Älä koskaan koodaa yli kahta tuntia yhten menoon!
+
+> 💡 Kätevä tapa... 
+> :beer: 👌 💯 🔥 😎 
+
 
